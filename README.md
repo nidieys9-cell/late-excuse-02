@@ -46,3 +46,5 @@ writes it with no trailing newline to `$ENTRY_OUTPUT` (default
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+![make.fun](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61.svg)
